@@ -1,5 +1,7 @@
 
-Diagram goes here...
+Here is how to use daming components to implement the feature:
+![](http://hippoom.github.io/images/daming/flow-send-sms-verification-code.png)
+![](http://hippoom.github.io/images/daming/flow-verify-sms-verification-code.png)
 
 [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.github.hippoom/sms-verification-starter/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.hippoom/sms-verification-starter)
 
