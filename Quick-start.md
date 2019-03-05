@@ -1,3 +1,6 @@
+
+Diagram goes here...
+
 [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.github.hippoom/sms-verification-starter/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.hippoom/sms-verification-starter)
 
 Add this starter to your project
