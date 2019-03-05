@@ -6,3 +6,7 @@ See [quick start]() for details.
 
 The components follows a [Ports and Adapters](https://herbertograca.com/2017/09/14/ports-adapters-architecture/) architecture which means it is easy to adapter your sms provider and other integrations.
 
+(Diagram goes here)
+
+
+
