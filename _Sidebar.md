@@ -7,6 +7,6 @@
 * Security Concerns
   * [Sms Whitelist](https://github.com/TheBund1st/daming/wiki/Sms-Whitelist)
   * [Invalidate Sms Verification Code Given Too Many Failure Attempts](https://github.com/TheBund1st/daming/wiki/Invalidate-Sms-Verification-Code-Given-Too-Many-Failure-Attempts)
-    
+  * [Rate Limiting Request Sms Verification Code](https://github.com/TheBund1st/daming/wiki/Rate-Limiting-Request-Sms-Verification-Code)    
 
 
