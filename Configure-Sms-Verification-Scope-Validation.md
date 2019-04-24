@@ -3,7 +3,7 @@
 `Daming`提供了`SVS`机制，在`请求短信验证码`和`验证短信验证码`时，需要指定`Scope`，见API文档（TODO）
 
 ### SVS校验机制
-为避免User Agent传入非法的`SVS`，`com.thebund1st.daming.core.SmsVerificationScopePattern`为`SVS`的校验实现提供了抽象，你可以在项目中扩展该接口来定制验证机制。
+为避免User Agent传入非法的`SVS`，`com.thebund1st.daming.core.SmsVerificationScopePattern`为`SVS`的校验实现提供了抽象，你可以在项目中扩展该接口来定制校验机制。
 
 #### 默认的校验实现
 `Daming`为`SmsVerificationScopePattern`提供了开箱即用的实现`StaticSmsVerificationScopePattern`，并可以通过配置文件/环境变量设置合法的`SVS`：
