@@ -3,4 +3,5 @@
 * [Quick Start](https://github.com/TheBund1st/daming/wiki/Quick-start)
 * [Customize your sms sender](https://github.com/TheBund1st/daming/wiki/Customize-your-sms-sender)
 * [Sms Verification Scope](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Scope-Validation)
+* [Sms Whitelist](https://github.com/TheBund1st/daming/wiki/Sms-Whitelist)
 
