@@ -1,6 +1,9 @@
 * [Why daming](https://github.com/TheBund1st/daming/wiki/Why-daming)
 * [How daming helps](https://github.com/TheBund1st/daming/wiki/How-daming-helps)
-* [Quick Start](https://github.com/TheBund1st/daming/wiki/Quick-start)
+* Tutorial
+   * [in 2 Minutes](https://github.com/TheBund1st/daming/wiki/Quick-start)
+   * in 15 Minutes
+   * in 60 Minutes
 * [Customize your sms sender](https://github.com/TheBund1st/daming/wiki/Customize-your-sms-sender)
 * [Sms Verification Scope](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Scope-Validation)
 * JWT
