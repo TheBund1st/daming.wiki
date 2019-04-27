@@ -37,4 +37,10 @@ daming.jwt.key.bucketName=keepsecret
 daming.jwt.key.objectName=private-key.der
 ```
 
+### JWT过期机制
+应该为你签发的JWT设置一个较短的时间，以降低该JWT暴露后的风险，你可以通过环境变量\配置文件设置JWT的过期时间：
+```
+# application-{profile}.properties，默认为900秒
+daming.jwt.expires=15
+```
  
