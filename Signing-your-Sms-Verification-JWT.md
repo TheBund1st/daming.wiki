@@ -23,7 +23,7 @@ daming.jwt.key.file.location=/home/your-app/a-private-key.der
 ```
 
 ##### 从Aliyun OSS中读取密钥内容
-将私钥部署到服务器上（尤其是在集群环境下，可能需要部署到多个节点）增加了私钥暴露的风险，因此`Daming`还提供了从Aliyun OSS中读取私钥的实现。
+将私钥部署到服务器上（尤其是在集群环境下，可能需要部署到多个节点）增加了私钥暴露的风险，因此`Daming`还提供了从Aliyun OSS中读取私钥的实现(记得将私钥保存在私有读写的Bucket中)。
 你可以通过环境变量\配置文件设置aliyun OSS的访问地址：
 
 ```
