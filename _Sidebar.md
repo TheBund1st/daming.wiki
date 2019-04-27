@@ -8,6 +8,7 @@
 * [Sms Verification Scope](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Scope-Validation)
 * JWT
   * [Singing your JWT](https://github.com/TheBund1st/daming/wiki/Signing-your-JWT)
+  * [Verifying the JWT](https://github.com/TheBund1st/daming/wiki/Verifying--Sms-Verification-JWT)
 * Security Concerns
   * [Sms Whitelist](https://github.com/TheBund1st/daming/wiki/Sms-Whitelist)
   * [Invalidate Sms Verification Code Given Too Many Failure Attempts](https://github.com/TheBund1st/daming/wiki/Invalidate-Sms-Verification-Code-Given-Too-Many-Failure-Attempts)
