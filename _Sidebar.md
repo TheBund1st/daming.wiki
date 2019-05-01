@@ -9,6 +9,7 @@
 * JWT
   * [Singing your JWT](https://github.com/TheBund1st/daming/wiki/Signing-your-Sms-Verification-JWT)
   * [Verifying the JWT](https://github.com/TheBund1st/daming/wiki/Verifying--Sms-Verification-JWT)
+  * [Disable JWT issuer in your monolithic application](https://github.com/TheBund1st/daming/wiki/Disable-Issuing-Jwt-in-your-monolithic-application)
 * Security Concerns
   * [Sms Whitelist](https://github.com/TheBund1st/daming/wiki/Sms-Whitelist)
   * [Invalidate Sms Verification Code Given Too Many Failure Attempts](https://github.com/TheBund1st/daming/wiki/Invalidate-Sms-Verification-Code-Given-Too-Many-Failure-Attempts)
