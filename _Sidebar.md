@@ -14,4 +14,5 @@
   * [Invalidate Sms Verification Code Given Too Many Failure Attempts](https://github.com/TheBund1st/daming/wiki/Invalidate-Sms-Verification-Code-Given-Too-Many-Failure-Attempts)
   * [Rate Limiting Request Sms Verification Code](https://github.com/TheBund1st/daming/wiki/Rate-Limiting-Request-Sms-Verification-Code)    
 * [Working with Spring Boot 1.x](https://github.com/TheBund1st/daming/wiki/Working-with-Spring-Boot-1.x)
-
+* Examples
+  * [Sms Login](https://github.com/TheBund1st/daming/wiki/Sms-Login-Example)
