@@ -16,3 +16,4 @@
 * [Working with Spring Boot 1.x](https://github.com/TheBund1st/daming/wiki/Working-with-Spring-Boot-1.x)
 * Examples
   * [Sms Login](https://github.com/TheBund1st/daming/wiki/Sms-Login-Example)
+  * [@SmsVerificationRequired](https://github.com/TheBund1st/daming/wiki/@SmsVerificationRequired-Example)
