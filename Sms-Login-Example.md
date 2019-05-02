@@ -1,0 +1,1 @@
+该[示例项目](https://github.com/TheBund1st/daming/tree/master/examples/sms-login)展示了如何使用`sms-verificaiton-starter-sdk`实现短信登录
