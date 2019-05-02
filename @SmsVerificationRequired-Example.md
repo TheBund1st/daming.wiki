@@ -1,0 +1,1 @@
+该[示例项目](https://github.com/TheBund1st/daming/tree/master/examples/very-important-operation)展示了如何使用`sms-verificaiton-starter-sdk`的`SmsVerificationRequired`注解保护重要的API
