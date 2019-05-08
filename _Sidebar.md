@@ -3,6 +3,8 @@
 * [Integration Patterns](https://github.com/TheBund1st/daming/wiki/Integration-Patterns)
 * [Installation](https://github.com/TheBund1st/daming/wiki/Installation)
 * [Quick Start](https://github.com/TheBund1st/daming/wiki/Quick-start)
+* Specifications
+  * [Sms verification code should expire in a short time](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Code-should-expire-in-a-very-short-time)
 * [Customize your sms sender](https://github.com/TheBund1st/daming/wiki/Customize-your-sms-sender)
 * [Sms Verification Scope](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Scope-Validation)
 * JWT
