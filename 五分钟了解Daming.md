@@ -1,9 +1,31 @@
+我们将协助您在5分钟内使用`Daming`搭建一个短信验证的示例。
+
+#### 前置准备
+1. 一个空白的[Spring Boot 2](https://spring.io/projects/spring-boot)项目，您可以使用[Initializer](https://start.spring.io/)快速搭建一个
+2. 依赖管理工具，假设您使用的是[gradle](https://gradle.org/)
+3. 一个本地的[Redis](https://redis.io/)实例
+4. 你最喜欢的`IDE`，例如[IntelliJ IDEA](https://www.jetbrains.com/idea/)
+
+#### 安装Daming
+您可以从`Maven Central`获得`Daming`的最新版本：[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.github.hippoom/sms-verification-starter/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.hippoom/sms-verification-starter)，使用`gradle`安装`Daming`：
+```groovy
+compile "com.github.hippoom:sms-verification-starter:${latestVersion}"
+
+# 使用 spring-data-redis 2.x 
+compile "org.springframework.data:spring-data-redis:2.1.2.RELEASE"
+```
+
+
+#### 请求发送验证码
+
+#### 校验验证码
+
+#### 进一步阅读
 
 Here is how to use daming components to implement the feature:
 ![](http://hippoom.github.io/images/daming/flow-send-sms-verification-code.png)
 ![](http://hippoom.github.io/images/daming/flow-verify-sms-verification-code.png)
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.github.hippoom/sms-verification-starter/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.hippoom/sms-verification-starter)
 
 Add this starter to your project
 
