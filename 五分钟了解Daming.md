@@ -4,9 +4,11 @@
 1. 一个空白的[Spring Boot 2](https://spring.io/projects/spring-boot)项目，您可以使用[Initializer](https://start.spring.io/)快速搭建一个
 2. 依赖管理工具，假设您使用的是[gradle](https://gradle.org/)
 3. 一个本地的[Redis](https://redis.io/)实例
-4. 你最喜欢的`IDE`，例如[IntelliJ IDEA](https://www.jetbrains.com/idea/)
+4. 签发[JWT](https://jwt.io/)所需的私钥，可以[自行制作](https://www.digicert.com/ssl-support/openssl-quick-reference-guide.htm)，也可以拷贝本项目源码中的[私钥](https://github.com/TheBund1st/daming/blob/master/sms-verification-core/sms-verification-private.der)（仅用作演示，请勿使用在生产用途）
+5. 你最喜欢的`IDE`，例如[IntelliJ IDEA](https://www.jetbrains.com/idea/)
 
-#### 安装Daming
+#### 安装并配置Daming
+1. 安装  
 您可以从`Maven Central`获得`Daming`的最新版本：[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.github.hippoom/sms-verification-starter/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.hippoom/sms-verification-starter)，使用`gradle`安装`Daming`：
 ```groovy
 compile "com.github.hippoom:sms-verification-starter:${latestVersion}"
@@ -15,113 +17,56 @@ compile "com.github.hippoom:sms-verification-starter:${latestVersion}"
 compile "org.springframework.data:spring-data-redis:2.1.2.RELEASE"
 ```
 
+2. 配置  
+由于还需要一些简单的配置，指导`Daming`如何工作，在`spring-boot`项目中，可以使用[profile或环境变量](https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html)来注入配置项：  
+
+```properties
+# src/main/resources/application.properties
+
+# 设置验证码用途
+daming.sms.verification.scope.valid=DEMO
+
+# 设置校验成功后签发JWT时使用的私钥
+daming.jwt.key.file=/home/your-app/sms-verification-private.der 
+```
+
+3. 启动应用
+`Daming`已经准备就绪，启动您的`spring-boot`应用！
 
 #### 请求发送验证码
+打开终端，使用`Daming`内置的API请求验证码：
+```jshelllanguage
+curl -v -H 'Content-Type:application/json;charset=UTF-8' -XPOST localhost:8080/api/sms/verification/code -d '{"mobile": "your-mobile-phone-number", "scope": "DEMO"}'
+```
+默认情况下，`Daming`并不会真的发送短信，而是在日志中输出：
+```
+c.t.d.sms.SmsVerificationCodeSenderStub  : Sending [DEMO] code 262843 to [your-mobile-phone-number], the code is expiring in PT1M
+```
+取其中`code`后的6位数字待用。
 
 #### 校验验证码
+打开终端，使用`Daming`内置的API校验验证码：
+```jshelllanguage
+curl -v -H 'Content-Type:application/json;charset=UTF-8' -XDELETE localhost:8080/api/sms/verification/code -d '{"mobile": "your-mobile-phone-number", "scope": "DEMO", "code": "the code"}'
+```
+应该会得到如下响应:
+```jshelllanguage
+{"token":"eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJ2ZXJpZmllZE1vYmlsZVBob25lTnVtYmVyIiwibW9iaWxlIjoiMTM5MTc3Nzc3NjMiLCJzY29wZSI6IkRFTU8iLCJleHAiOjE1NjAyNjgzNjV9.hAmB725zVor3mu0lCNlyIjdvnmaRhFmoVRdJUUUMHEEXFo2lBRTlV_1Te02Br0_Juz8gnpAW-8rtVptaFV3fIYogd-T4pVQw4ahXnWV7u_pOkLZLdvOg38v2WRL6YOYDAF1EoFqJU5unnG6bgCFY3dfQFOuggExyPoUUV6ZLh7pvNuDz-fhGzjH9fVrpC9zuxjUU_EHxXxqGg-FTyB9cprqorNdYUvoHJcWSeGUjvVhiSMdn_QqetYFECPyWsFaL7uDtNbBP3ePD-17jcJg_QG1S9mwtnOaD4tNgR0muKbzxoNP7Wzn6BpuQ0dKk-aLzJ5sIMcJ_ZFa5ysB1mDTCRA"}
+```
+如果使用JWT验证工具解析该`token`（如果没有现成的工具，可使用https://jwt.io/），应该会得到
+```
+{
+  "sub": "verifiedMobilePhoneNumber",
+  "mobile": "your-mobile-phone-number",
+  "scope": "DEMO",
+  "exp": 1560268365
+}
+```
+它表示`Daming`已验证该`mobile`对于`scope`有效，该token在`exp`前有效。
 
 #### 进一步阅读
+如您所见，仅仅简单的几行配置，就可以启动一个短信验证服务。
+另一方面，可能您也会有以下疑惑：  
+1. 请求验证码时要求的scope是用来做什么的？请参考[这里](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Scope-Validation)
+2. 为什么要签发JWT？请参考[这里](https://github.com/TheBund1st/daming/wiki/Signing-your-Sms-Verification-JWT)
 
-Here is how to use daming components to implement the feature:
-![](http://hippoom.github.io/images/daming/flow-send-sms-verification-code.png)
-![](http://hippoom.github.io/images/daming/flow-verify-sms-verification-code.png)
-
-
-Add this starter to your project
-
-With gradle:
-```groovy
-compile group: "com.github.hippoom:sms-verification-starter:${latestVersion}"
-
-# RedisSmsVerificationStore depends on this
-compile "org.springframework.data:spring-data-redis:2.1.2.RELEASE"
-```
-
-You'll need to setup private key location so that the application can generate a JWT once the mobile number is verified.
-
-```properties
-# application-{profile}.properties
-daming.jwt.privateKeyFileLocation=/home/your-app/sms-verification-private.der
-```
-Start your app, and run
-
-```jshelllanguage
->curl -H 'Content-Type: application/json' -XPOST ${host}:${port}/api/sms/verification/code -d '{"mobile": "${your mobile}"}'
-```
-
-You'll see the following log entry
-```jshelllanguage
-Sending verification code ${a code} to mobile {your masked mobile}, the code is expiring in PT1M
-```
-
-Copy the code and run this since it does not send you a message by default 
-
-```jshelllanguage
->curl -H 'Content-Type: application/json' -XDELETE ${host}:${port}/api/sms/verification/code -d '{"mobile": "${your mobile}","code":"${the code}"}'
-{"token":"{a very long string}"}%
-```
-
-## What I can do with the JWT
-The JWT contains the mobile phone number that has been verified. The client can sent it to next endpoint such as register or login.
-The endpoint should verify the JWT with the public key paired to the private key and extract the mobile:
-
-```java
-Jwts.parser().setSigningKey(getPublicKey("./sms-verification-public.der"))
-                .parseClaimsJws(actual).getBody().get("mobile")
-                
-private PublicKey getPublicKey(String filename) throws Exception {
-
-        byte[] keyBytes = Files.readAllBytes(Paths.get(filename))
-
-        X509EncodedKeySpec spec =
-                new X509EncodedKeySpec(keyBytes)
-        KeyFactory kf = KeyFactory.getInstance("RSA")
-        return kf.generatePublic(spec)
-    }                
-```
-
- 
-
-## Using Aliyun Sms
-
-The starter supports aliyun sms out of box, you can enable it by 
-
-```properties
-# application-{profile}.properties
-daming.sms.provider=aliyun
-```
-
-And access key and secret if you don't have a configured IAcsClient instance
-
-```properties
-daming.aliyun.accessKeyId={your key id}
-daming.aliyun.accessKeySecret={your key secret}
-```
-
-Do remember to include aliyun sdk in your dependencies
-
-```groovy
-    compile("com.aliyun:aliyun-java-sdk-core:4.0.6")
-    compile("com.aliyun:aliyun-java-sdk-dysmsapi:1.1.0")
-```
-
-or with a configured IAcsClient instance named `acsClient`
-
-
-```java
-@Bean(name="acsClient")
-public IAcsClient acsClient() {
-    IClientProfile profile = DefaultProfile.getProfile(regionId, accessKeyId, accessKeySecret);
-    DefaultProfile.addEndpoint("cn-hangzhou", "cn-hangzhou", "Dysmsapi", "dysmsapi.aliyuncs.com");
-    // other configurations
-    return new DefaultAcsClient(profile);
-}
-
-```
-
-The last step is to configure sms signature and template code, you can find them on Aliyun Sms's console
-
-```properties
-daming.aliyun.sms.signature={your text} #encode it in unicode
-daming.aliyun.sms.templateCode={your code}
-```
