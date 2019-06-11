@@ -1,4 +1,4 @@
-* [Why daming](https://github.com/TheBund1st/daming/wiki/Why-daming)
+* [什么是Daming](https://github.com/TheBund1st/daming/wiki/%E4%BB%80%E4%B9%88%E6%98%AFProject-Daming)
 * [How daming helps](https://github.com/TheBund1st/daming/wiki/How-daming-helps)
 * [Integration Patterns](https://github.com/TheBund1st/daming/wiki/Integration-Patterns)
 * [Installation](https://github.com/TheBund1st/daming/wiki/Installation)
