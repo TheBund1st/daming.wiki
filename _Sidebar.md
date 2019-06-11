@@ -1,4 +1,5 @@
 * [两分钟Daming](https://github.com/TheBund1st/daming/wiki/%E4%B8%A4%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3Daming)
+* [五分钟Daming](https://github.com/TheBund1st/daming/wiki/%E4%BA%94%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3Daming)
 * [How daming helps](https://github.com/TheBund1st/daming/wiki/How-daming-helps)
 * [Integration Patterns](https://github.com/TheBund1st/daming/wiki/Integration-Patterns)
 * [Installation](https://github.com/TheBund1st/daming/wiki/Installation)
