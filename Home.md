@@ -1,1 +1,1 @@
-Project Daming aims to provide battle tested components to simplify sms verification implementation.
+[什么是Daming](https://github.com/TheBund1st/daming/wiki/%E4%BB%80%E4%B9%88%E6%98%AFProject-Daming)
