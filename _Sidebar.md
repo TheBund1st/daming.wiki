@@ -20,4 +20,4 @@
 * 示例
   * [短信登录](https://github.com/TheBund1st/daming/wiki/Sms-Login-Example)
   * [@SmsVerificationRequired](https://github.com/TheBund1st/daming/wiki/@SmsVerificationRequired-Example)
-* 变更历史
+* 变更历史（TBD）
