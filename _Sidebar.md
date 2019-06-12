@@ -7,6 +7,8 @@
   * [安装Daming](https://github.com/TheBund1st/daming/wiki/%E5%AE%89%E8%A3%85Daming)
   * [Sms Verification Scope](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Scope-Validation)
   * [集成短信供应商](https://github.com/TheBund1st/daming/wiki/Customize-your-sms-sender)
+    * [集成阿里云短信服务]()
+    * [集成其他短信服务]()
   * JWT
     * [Singing your JWT](https://github.com/TheBund1st/daming/wiki/Signing-your-Sms-Verification-JWT)
     * [Verifying the JWT](https://github.com/TheBund1st/daming/wiki/Verifying--Sms-Verification-JWT)
