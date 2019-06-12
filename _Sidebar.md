@@ -6,7 +6,7 @@
   * [集成模式](https://github.com/TheBund1st/daming/wiki/%E9%9B%86%E6%88%90%E6%A8%A1%E5%BC%8F)
   * [安装Daming](https://github.com/TheBund1st/daming/wiki/%E5%AE%89%E8%A3%85Daming)
   * [Sms Verification Scope](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Scope-Validation)
-  * [集成短信发送供应商](https://github.com/TheBund1st/daming/wiki/Customize-your-sms-sender)
+  * [集成短信供应商](https://github.com/TheBund1st/daming/wiki/Customize-your-sms-sender)
   * JWT
     * [Singing your JWT](https://github.com/TheBund1st/daming/wiki/Signing-your-Sms-Verification-JWT)
     * [Verifying the JWT](https://github.com/TheBund1st/daming/wiki/Verifying--Sms-Verification-JWT)
