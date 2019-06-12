@@ -51,4 +51,5 @@
 Daming，是上海市大名路的简称，位于外滩附近
 
 #### 进一步阅读
-如果想快速搭建一个演示应用，请看[这里](https://github.com/TheBund1st/daming/wiki/%E5%8D%81%E4%BA%94%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3Daming)
+如果想快速搭建一个演示应用，请看[这里](https://github.com/TheBund1st/daming/wiki/%E5%8D%81%E4%BA%94%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3Daming)  
+如果想了解Daming的集成模式，请看[这里](https://github.com/TheBund1st/daming/wiki/%E9%9B%86%E6%88%90%E6%A8%A1%E5%BC%8F)
