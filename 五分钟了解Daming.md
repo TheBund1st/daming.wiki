@@ -66,7 +66,8 @@ curl -v -H 'Content-Type:application/json;charset=UTF-8' -XDELETE localhost:8080
 
 #### 进一步阅读
 如您所见，仅仅简单的几行配置，就可以启动一个短信验证服务。
-另一方面，可能您也会有以下疑惑：  
+如果想了解`Daming`背后的故事，请移步[这里](https://github.com/TheBund1st/daming/wiki/%E5%8D%81%E4%BA%94%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3Daming)  
+另一方面，如果您对以下话题更感兴趣的话：  
 1. 请求验证码时要求的scope是用来做什么的？请参考[这里](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Scope-Validation)
 2. 为什么要签发JWT？请参考[这里](https://github.com/TheBund1st/daming/wiki/Signing-your-Sms-Verification-JWT)
 
