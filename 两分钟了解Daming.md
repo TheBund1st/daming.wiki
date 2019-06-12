@@ -3,7 +3,7 @@
 `WHO`:需要为软件应用添加短信验证功能  
 `THE`:`Project Daming`  
 `IS A`: 开源的`spring-boot-starter`  
-`THAT`: 提供开箱即用的短信验证功能
+`THAT`: 提供开箱即用的短信验证功能  
 `UNLIKE`: 短信供应商提供的`SDK`  
 `OUR PRODUCT`:   
 * 以组件的形式，降低从零构建的开发成本和质量风险  
