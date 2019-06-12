@@ -1,16 +1,20 @@
-* [两分钟了解Daming](https://github.com/TheBund1st/daming/wiki/%E4%B8%A4%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3Daming)
-* [五分钟了解Daming](https://github.com/TheBund1st/daming/wiki/%E4%BA%94%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3Daming)
-* [十五分钟了解Daming](https://github.com/TheBund1st/daming/wiki/%E5%8D%81%E4%BA%94%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3Daming)
-* [集成模式](https://github.com/TheBund1st/daming/wiki/%E9%9B%86%E6%88%90%E6%A8%A1%E5%BC%8F)
-* [安装Daming](https://github.com/TheBund1st/daming/wiki/%E5%AE%89%E8%A3%85Daming)
+* 快速入门
+  * [两分钟了解Daming](https://github.com/TheBund1st/daming/wiki/%E4%B8%A4%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3Daming)
+  * [五分钟了解Daming](https://github.com/TheBund1st/daming/wiki/%E4%BA%94%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3Daming)
+  * [十五分钟了解Daming](https://github.com/TheBund1st/daming/wiki/%E5%8D%81%E4%BA%94%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3Daming)
+* 详细介绍
+  * [集成模式](https://github.com/TheBund1st/daming/wiki/%E9%9B%86%E6%88%90%E6%A8%A1%E5%BC%8F)
+  * [安装Daming](https://github.com/TheBund1st/daming/wiki/%E5%AE%89%E8%A3%85Daming)
+  * [Sms Verification Scope](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Scope-Validation)
+  * [集成短信发送供应商](https://github.com/TheBund1st/daming/wiki/Customize-your-sms-sender)
 * Specifications
   * Security Concerns
     * [Sms Whitelist](https://github.com/TheBund1st/daming/wiki/Sms-Whitelist)
     * [Invalidate Sms Verification Code Given Too Many Failure Attempts](https://github.com/TheBund1st/daming/wiki/Invalidate-Sms-Verification-Code-Given-Too-Many-Failure-Attempts)
     * [Rate Limiting Request Sms Verification Code](https://github.com/TheBund1st/daming/wiki/Rate-Limiting-Request-Sms-Verification-Code)  
     * [Sms verification code should expire in a short time](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Code-should-expire-in-a-very-short-time)
-* [Customize your sms sender](https://github.com/TheBund1st/daming/wiki/Customize-your-sms-sender)
-* [Sms Verification Scope](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Scope-Validation)
+
+
 * JWT
   * [Singing your JWT](https://github.com/TheBund1st/daming/wiki/Signing-your-Sms-Verification-JWT)
   * [Verifying the JWT](https://github.com/TheBund1st/daming/wiki/Verifying--Sms-Verification-JWT)
