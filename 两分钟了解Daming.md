@@ -14,4 +14,5 @@
 
 
 #### 进一步阅读
-想要了解Daming背后的故事？请看[这里](https://github.com/TheBund1st/daming/wiki/%E4%BA%94%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3Daming)
+* 不就是个短信验证嘛，有这么复杂吗？请看[这里](https://github.com/TheBund1st/daming/wiki/%E4%BA%94%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3Daming)  
+* 想了解如何使用Daming？请看[这里](https://github.com/TheBund1st/daming/wiki/%E9%9B%86%E6%88%90%E6%A8%A1%E5%BC%8F)
