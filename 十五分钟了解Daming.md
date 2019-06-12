@@ -1,4 +1,4 @@
-我们将协助您在15分钟内使用`Daming`搭建一个短信验证的示例。
+我们将协助您在15分钟内使用`Daming`搭建一个短信验证的微服务。
 
 #### 前置准备
 1. 一个空白的[Spring Boot 2](https://spring.io/projects/spring-boot)项目，您可以使用[Initializer](https://start.spring.io/)快速搭建一个
@@ -68,5 +68,6 @@ curl -v -H 'Content-Type:application/json;charset=UTF-8' -XDELETE localhost:8080
 如您所见，仅仅简单的几行配置，就可以启动一个短信验证服务。
 另一方面，如果您有以下疑惑：  
 1. 请求验证码时要求的scope是用来做什么的？请参考[这里](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Scope-Validation)
-2. 为什么要签发JWT？请参考[这里](https://github.com/TheBund1st/daming/wiki/Signing-your-Sms-Verification-JWT)
+2. 为什么要签发JWT？请参考[这里](https://github.com/TheBund1st/daming/wiki/Signing-your-Sms-Verification-JWT)  
+3. 我能为单体应用嵌入Daming吗？请参考[这里](https://github.com/TheBund1st/daming/wiki/%E9%9B%86%E6%88%90%E6%A8%A1%E5%BC%8F)
 
