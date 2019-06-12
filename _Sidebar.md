@@ -13,6 +13,9 @@
     * [Singing your JWT](https://github.com/TheBund1st/daming/wiki/Signing-your-Sms-Verification-JWT)
     * [Verifying the JWT](https://github.com/TheBund1st/daming/wiki/Verifying--Sms-Verification-JWT)
     * [Disable JWT issuer in your monolithic application](https://github.com/TheBund1st/daming/wiki/Disable-Issuing-Jwt-in-your-monolithic-application)  
+  * API（TBD）
+    * [请求验证码]
+    * [校验验证码]
   * [短信发送白名单](https://github.com/TheBund1st/daming/wiki/Sms-Whitelist)
   * [防止验证码暴力破解](https://github.com/TheBund1st/daming/wiki/Invalidate-Sms-Verification-Code-Given-Too-Many-Failure-Attempts)
   * [验证码发送限流](https://github.com/TheBund1st/daming/wiki/Rate-Limiting-Request-Sms-Verification-Code)  
