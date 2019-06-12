@@ -2,7 +2,7 @@
   * [两分钟了解Daming](https://github.com/TheBund1st/daming/wiki/%E4%B8%A4%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3Daming)
   * [五分钟了解Daming](https://github.com/TheBund1st/daming/wiki/%E4%BA%94%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3Daming)
   * [十五分钟了解Daming](https://github.com/TheBund1st/daming/wiki/%E5%8D%81%E4%BA%94%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3Daming)
-* 详细介绍
+* 文档
   * [集成模式](https://github.com/TheBund1st/daming/wiki/%E9%9B%86%E6%88%90%E6%A8%A1%E5%BC%8F)
   * [安装Daming](https://github.com/TheBund1st/daming/wiki/%E5%AE%89%E8%A3%85Daming)
   * [Sms Verification Scope](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Scope-Validation)
