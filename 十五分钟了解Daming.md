@@ -1,4 +1,4 @@
-我们将协助您在5分钟内使用`Daming`搭建一个短信验证的示例。
+我们将协助您在15分钟内使用`Daming`搭建一个短信验证的示例。
 
 #### 前置准备
 1. 一个空白的[Spring Boot 2](https://spring.io/projects/spring-boot)项目，您可以使用[Initializer](https://start.spring.io/)快速搭建一个
