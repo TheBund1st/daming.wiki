@@ -7,19 +7,16 @@
   * [安装Daming](https://github.com/TheBund1st/daming/wiki/%E5%AE%89%E8%A3%85Daming)
   * [Sms Verification Scope](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Scope-Validation)
   * [集成短信发送供应商](https://github.com/TheBund1st/daming/wiki/Customize-your-sms-sender)
-* Specifications
-  * Security Concerns
-    * [Sms Whitelist](https://github.com/TheBund1st/daming/wiki/Sms-Whitelist)
-    * [Invalidate Sms Verification Code Given Too Many Failure Attempts](https://github.com/TheBund1st/daming/wiki/Invalidate-Sms-Verification-Code-Given-Too-Many-Failure-Attempts)
-    * [Rate Limiting Request Sms Verification Code](https://github.com/TheBund1st/daming/wiki/Rate-Limiting-Request-Sms-Verification-Code)  
-    * [Sms verification code should expire in a short time](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Code-should-expire-in-a-very-short-time)
-
-
-* JWT
-  * [Singing your JWT](https://github.com/TheBund1st/daming/wiki/Signing-your-Sms-Verification-JWT)
-  * [Verifying the JWT](https://github.com/TheBund1st/daming/wiki/Verifying--Sms-Verification-JWT)
-  * [Disable JWT issuer in your monolithic application](https://github.com/TheBund1st/daming/wiki/Disable-Issuing-Jwt-in-your-monolithic-application)  
-* [Working with Spring Boot 1.x](https://github.com/TheBund1st/daming/wiki/Working-with-Spring-Boot-1.x)
-* Examples
+  * JWT
+    * [Singing your JWT](https://github.com/TheBund1st/daming/wiki/Signing-your-Sms-Verification-JWT)
+    * [Verifying the JWT](https://github.com/TheBund1st/daming/wiki/Verifying--Sms-Verification-JWT)
+    * [Disable JWT issuer in your monolithic application](https://github.com/TheBund1st/daming/wiki/Disable-Issuing-Jwt-in-your-monolithic-application)  
+  * [短信发送白名单](https://github.com/TheBund1st/daming/wiki/Sms-Whitelist)
+  * [防止验证码暴力破解](https://github.com/TheBund1st/daming/wiki/Invalidate-Sms-Verification-Code-Given-Too-Many-Failure-Attempts)
+  * [验证码发送限流](https://github.com/TheBund1st/daming/wiki/Rate-Limiting-Request-Sms-Verification-Code)  
+  * [设置验证码有效期](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Code-should-expire-in-a-very-short-time)
+  * 已知问题
+    * [Working with Spring Boot 1.x](https://github.com/TheBund1st/daming/wiki/Working-with-Spring-Boot-1.x)
+* 示例
   * [Sms Login](https://github.com/TheBund1st/daming/wiki/Sms-Login-Example)
   * [@SmsVerificationRequired](https://github.com/TheBund1st/daming/wiki/@SmsVerificationRequired-Example)
