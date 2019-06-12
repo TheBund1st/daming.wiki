@@ -16,7 +16,8 @@
   * [验证码发送限流](https://github.com/TheBund1st/daming/wiki/Rate-Limiting-Request-Sms-Verification-Code)  
   * [设置验证码有效期](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Code-should-expire-in-a-very-short-time)
   * 已知问题
-    * [Working with Spring Boot 1.x](https://github.com/TheBund1st/daming/wiki/Working-with-Spring-Boot-1.x)
+    * [兼容Spring Boot 1.x](https://github.com/TheBund1st/daming/wiki/Working-with-Spring-Boot-1.x)
 * 示例
-  * [Sms Login](https://github.com/TheBund1st/daming/wiki/Sms-Login-Example)
+  * [短信登录](https://github.com/TheBund1st/daming/wiki/Sms-Login-Example)
   * [@SmsVerificationRequired](https://github.com/TheBund1st/daming/wiki/@SmsVerificationRequired-Example)
+* 变更历史
