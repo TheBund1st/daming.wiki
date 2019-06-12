@@ -39,7 +39,7 @@
 ### 为什么是spring boot starter
 在微服务的大潮下，如果想要复用短信验证的能力，最先想到的是开发一个短信验证服务，开放API给Consumer验证手机号码或是短信登录，名字我都想好了，叫`sms-otp`（OPT为one time password缩写）。
 
-
+![sms-opt-service](https://insights.thoughtworks.cn/wp-content/uploads/2019/05/1-sms-otp.png)
 
 （sms-otp 服务）
 
