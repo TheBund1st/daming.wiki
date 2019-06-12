@@ -9,10 +9,7 @@
   * [集成短信供应商](https://github.com/TheBund1st/daming/wiki/Customize-your-sms-sender)
     * [阿里云短信服务]()
     * [其他短信服务]()
-  * JWT
-    * [Singing your JWT](https://github.com/TheBund1st/daming/wiki/Signing-your-Sms-Verification-JWT)
-    * [Verifying the JWT](https://github.com/TheBund1st/daming/wiki/Verifying--Sms-Verification-JWT)
-    * [Disable JWT issuer in your monolithic application](https://github.com/TheBund1st/daming/wiki/Disable-Issuing-Jwt-in-your-monolithic-application)  
+  * [什么是Sms Verification JWT](https://github.com/TheBund1st/daming/wiki/%E4%BB%80%E4%B9%88%E6%98%AFSms-Verification-JWT)  
   * API（TBD）
     * [请求验证码]
     * [校验验证码]
