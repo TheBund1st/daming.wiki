@@ -12,7 +12,7 @@
   * [什么是Sms Verification JWT](https://github.com/TheBund1st/daming/wiki/%E4%BB%80%E4%B9%88%E6%98%AFSms-Verification-JWT)  
   * API
     * [请求验证码](https://github.com/TheBund1st/daming/wiki/API-%E8%AF%B7%E6%B1%82%E9%AA%8C%E8%AF%81%E7%A0%81)
-    * [校验验证码]
+    * [校验验证码](https://github.com/TheBund1st/daming/wiki/API-%E6%A0%A1%E9%AA%8C%E9%AA%8C%E8%AF%81%E7%A0%81)
   * [短信发送白名单](https://github.com/TheBund1st/daming/wiki/Sms-Whitelist)
   * [防止验证码暴力破解](https://github.com/TheBund1st/daming/wiki/Invalidate-Sms-Verification-Code-Given-Too-Many-Failure-Attempts)
   * [验证码发送限流](https://github.com/TheBund1st/daming/wiki/Rate-Limiting-Request-Sms-Verification-Code)  
