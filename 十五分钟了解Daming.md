@@ -69,5 +69,6 @@ curl -v -H 'Content-Type:application/json;charset=UTF-8' -XDELETE localhost:8080
 另一方面，如果您有以下疑惑：  
 1. 请求验证码时要求的scope是用来做什么的？请参考[这里](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Scope-Validation)
 2. 为什么要签发JWT？请参考[这里](https://github.com/TheBund1st/daming/wiki/Signing-your-Sms-Verification-JWT)  
-3. 我能为单体应用嵌入Daming吗？请参考[这里](https://github.com/TheBund1st/daming/wiki/%E9%9B%86%E6%88%90%E6%A8%A1%E5%BC%8F)
+3. 如何集成短信供应商？请参考[这里](https://github.com/TheBund1st/daming/wiki/Customize-your-sms-sender)  
+4. 我能为单体应用嵌入Daming吗？请参考[这里](https://github.com/TheBund1st/daming/wiki/%E9%9B%86%E6%88%90%E6%A8%A1%E5%BC%8F)
 
