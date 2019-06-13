@@ -8,8 +8,8 @@ POST /api/sms/verification/code
 
 | name | type| required | description | validation
 |---|---|---|---|---|
-| mobile | String | true | 手机号码 |  |
-| scope  | String | true | [Sms Verification Scope](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Scope-Validation) |  |
+| mobile | String | true | 手机号码 | [可定制规则](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Scope-Validation#svs%E6%A0%A1%E9%AA%8C%E6%9C%BA%E5%88%B6) |
+| scope  | String | true | [Sms Verification Scope](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Scope-Validation) | [可定制规则](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Scope-Validation#svs%E6%A0%A1%E9%AA%8C%E6%9C%BA%E5%88%B6) |
 
 Example:  
 ```
