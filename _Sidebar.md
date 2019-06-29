@@ -9,6 +9,7 @@
   * [集成短信供应商](https://github.com/TheBund1st/daming/wiki/Customize-your-sms-sender)
     * [阿里云短信服务]()
     * [其他短信服务]()
+    * [SmsVerificationCodeSenderInterceptor](https://github.com/TheBund1st/daming/wiki/SmsVerificationCodeSenderInterceptor)
   * [什么是Sms Verification JWT](https://github.com/TheBund1st/daming/wiki/%E4%BB%80%E4%B9%88%E6%98%AFSms-Verification-JWT)  
   * API
     * [请求验证码](https://github.com/TheBund1st/daming/wiki/API-%E8%AF%B7%E6%B1%82%E9%AA%8C%E8%AF%81%E7%A0%81)
