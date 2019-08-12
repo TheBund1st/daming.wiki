@@ -14,6 +14,7 @@
   * API
     * [请求验证码](https://github.com/TheBund1st/daming/wiki/API-%E8%AF%B7%E6%B1%82%E9%AA%8C%E8%AF%81%E7%A0%81)
     * [校验验证码](https://github.com/TheBund1st/daming/wiki/API-%E6%A0%A1%E9%AA%8C%E9%AA%8C%E8%AF%81%E7%A0%81)
+    * [契约测试](https://github.com/TheBund1st/daming/wiki/%E5%A5%91%E7%BA%A6%E6%B5%8B%E8%AF%95)  
   * 非生产环境支持
     * [短信发送白名单](https://github.com/TheBund1st/daming/wiki/Sms-Whitelist)
     * [绕过短信验证码发送](https://github.com/TheBund1st/daming/wiki/%E7%BB%95%E8%BF%87%E7%9F%AD%E4%BF%A1%E9%AA%8C%E8%AF%81%E7%A0%81%E5%8F%91%E9%80%81)
@@ -21,7 +22,6 @@
   * [验证码发送限流](https://github.com/TheBund1st/daming/wiki/Rate-Limiting-Request-Sms-Verification-Code)  
   * [设置验证码有效期](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Code-should-expire-in-a-very-short-time)
   * 微服务模式的SDK (TBD)
-  * [契约测试](https://github.com/TheBund1st/daming/wiki/%E5%A5%91%E7%BA%A6%E6%B5%8B%E8%AF%95)  
   * 已知问题
     * [兼容Spring Boot 1.x](https://github.com/TheBund1st/daming/wiki/Working-with-Spring-Boot-1.x)
 * 示例
