@@ -21,6 +21,7 @@
   * [验证码发送限流](https://github.com/TheBund1st/daming/wiki/Rate-Limiting-Request-Sms-Verification-Code)  
   * [设置验证码有效期](https://github.com/TheBund1st/daming/wiki/Sms-Verification-Code-should-expire-in-a-very-short-time)
   * 微服务模式的SDK (TBD)
+  * [契约测试](https://github.com/TheBund1st/daming/wiki/%E5%A5%91%E7%BA%A6%E6%B5%8B%E8%AF%95)  
   * 已知问题
     * [兼容Spring Boot 1.x](https://github.com/TheBund1st/daming/wiki/Working-with-Spring-Boot-1.x)
 * 示例
