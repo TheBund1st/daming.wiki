@@ -1,0 +1,54 @@
+@startuml
+'https://plantuml.com/class-diagram
+
+package application {
+    package commands {
+
+    }
+
+    package queries {
+
+    }
+
+    package handlers {
+
+    }
+
+    package domain {
+
+    }
+
+    package events {
+
+    }
+}
+
+package adapters {
+        package http {
+            package spring {
+
+            }
+        }
+
+    package redis {
+            package spring {
+
+            }
+        }
+    package sms {
+                 package aliyun {
+
+                 }
+             }
+
+    package json {
+    }
+}
+
+adapters ..> application: uses / realizes
+handlers ..> commands: uses
+handlers ..> queries: uses
+handlers ..> domain: uses
+handlers ..> events: uses
+
+@enduml
