@@ -1,5 +1,9 @@
 How to use `Daming` to setup a sms pin micro service in 15 minutes
 
+The basic idea of using `daming` is adding its spring boot starter to your spring boot project.
+The starter will import libraries and boot spring beans automatically.
+With a few lines of configuration codes, you'll get a production ready sms verification feature.
+
 #### Prerequisites
 1. A blank [Spring Boot 2](https://spring.io/projects/spring-boot) project, you may use [Initializer](https://start.spring.io/) to setup one
 2. A dependence management tool, such as [gradle](https://gradle.org/)
